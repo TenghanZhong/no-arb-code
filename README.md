@@ -5,6 +5,8 @@ Surfaces*. The repository contains the analysis code, compact source data for
 the reported figures, numerical audit summaries, and a parameterized entry
 point for the complete rerun.
 
+**Paper:** [ACM Digital Library](https://doi.org/10.1145/3858063.3858699) · [arXiv:2611.00958](https://arxiv.org/abs/2611.00958)
+
 ## What is included
 
 - The single-maturity repair implementation with effective price bounds,
@@ -85,3 +87,7 @@ Exact machine-readable values are in `outputs/full_rerun_summary.json` and
 This repository contains redistributable analysis inputs and compact outputs.
 The raw market-data panel and large intermediate outputs are excluded; its
 digest is supplied for input verification. See `docs/ARTIFACT_CONTENTS.md`.
+
+## License
+
+The original software and accompanying software documentation are licensed under the [MIT License](LICENSE). The license does not grant rights to third-party data, dependencies, paper content, or other materials subject to separate terms. Data access and redistribution remain subject to the applicable source licenses.
